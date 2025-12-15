@@ -1,23 +1,81 @@
-printf
-scanf
-malloc
-calloc
-realloc
-free
-exit
-atoi
-atof
-strlen
-strcpy
-strcmp
-memcpy
-memset
-FILE
-fopen
-fclose
-fread
-fwrite
-size_t
-NULL
-EOF
-struct
+printf	printf(const char *format, ...)
+scanf	scanf(const char *format, ...)
+sprintf	sprintf(char *str, const char *format, ...)
+snprintf	snprintf(char *str, size_t size, const char *format, ...)
+puts	puts(const char *s)
+putchar	putchar(int c)
+getchar	getchar(void)
+perror	perror(const char *s)
+
+FILE	FILE
+fopen	fopen(const char *path, const char *mode)
+fclose	fclose(FILE *stream)
+fread	fread(void *ptr, size_t size, size_t nmemb, FILE *stream)
+fwrite	fwrite(const void *ptr, size_t size, size_t nmemb, FILE *stream)
+fseek	fseek(FILE *stream, long offset, int whence)
+ftell	ftell(FILE *stream)
+rewind	rewind(FILE *stream)
+fflush	fflush(FILE *stream)
+EOF	EOF
+
+malloc	malloc(size_t size)
+calloc	calloc(size_t nmemb, size_t size)
+realloc	realloc(void *ptr, size_t size)
+free	free(void *ptr)
+exit	exit(int status)
+abort	abort(void)
+atexit	atexit(void (*function)(void))
+system	system(const char *command)
+
+atoi	atoi(const char *nptr)
+atof	atof(const char *nptr)
+atol	atol(const char *nptr)
+strtol	strtol(const char *nptr, char **endptr, int base)
+strtod	strtod(const char *nptr, char **endptr)
+
+strlen	strlen(const char *s)
+strcpy	strcpy(char *dest, const char *src)
+strncpy	strncpy(char *dest, const char *src, size_t n)
+strcmp	strcmp(const char *s1, const char *s2)
+strncmp	strncmp(const char *s1, const char *s2, size_t n)
+strcat	strcat(char *dest, const char *src)
+strncat	strncat(char *dest, const char *src, size_t n)
+strchr	strchr(const char *s, int c)
+strrchr	strrchr(const char *s, int c)
+strstr	strstr(const char *haystack, const char *needle)
+
+memcpy	memcpy(void *dest, const void *src, size_t n)
+memmove	memmove(void *dest, const void *src, size_t n)
+memset	memset(void *s, int c, size_t n)
+memcmp	memcmp(const void *s1, const void *s2, size_t n)
+
+size_t	size_t
+NULL	NULL
+
+sqrt	sqrt(double x)
+pow	pow(double x, double y)
+fabs	fabs(double x)
+sin	sin(double x)
+cos	cos(double x)
+tan	tan(double x)
+asin	asin(double x)
+acos	acos(double x)
+atan	atan(double x)
+atan2	atan2(double y, double x)
+exp	exp(double x)
+log	log(double x)
+log10	log10(double x)
+floor	floor(double x)
+ceil	ceil(double x)
+round	round(double x)
+
+time	time(time_t *t)
+clock	clock(void)
+difftime	difftime(time_t end, time_t beginning)
+sleep	sleep(unsigned int seconds)
+
+struct	struct
+typedef	typedef
+enum	enum
+union	union
+sizeof	sizeof

@@ -30,6 +30,7 @@ set guifontwide=
 set guioptions-=b
 
 set complete=.,w,b,u,t,i,k
+set completeopt=menu,menuone
 
 " auto pair
 inoremap ( ()<Left>
